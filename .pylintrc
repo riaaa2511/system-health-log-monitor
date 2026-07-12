@@ -1,0 +1,13 @@
+[MASTER]
+ignore=venv,.venv,__pycache__
+
+[MESSAGES CONTROL]
+disable=
+    missing-module-docstring,
+    too-few-public-methods
+
+[FORMAT]
+max-line-length=100
+
+[DESIGN]
+max-args=6

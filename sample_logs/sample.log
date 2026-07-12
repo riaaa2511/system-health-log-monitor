@@ -1,0 +1,7 @@
+2026-07-10 10:00:01 INFO Service started
+2026-07-10 10:01:15 ERROR Database connection failed
+2026-07-10 10:02:30 WARNING High memory usage detected
+2026-07-10 10:03:45 ERROR Timeout while calling API
+2026-07-10 10:04:00 INFO Health check passed
+2026-07-10 10:05:12 WARNING Disk usage above 70 percent
+2026-07-10 10:06:30 INFO Backup completed successfully
