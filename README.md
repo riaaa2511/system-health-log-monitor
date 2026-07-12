@@ -2,7 +2,7 @@
 
 A lightweight Python CLI tool that monitors system health (CPU, memory, disk) and analyzes application log files for errors and warnings — built with a full CI/CD pipeline, unit tests, linting, and Docker support.
 
-![CI](https://github.com/YOUR_USERNAME/system-health-log-monitor/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/riaaa2511/system-health-log-monitor/actions/workflows/ci.yml/badge.svg)
 
 ## Why This Project
 
