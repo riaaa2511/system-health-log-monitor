@@ -51,7 +51,7 @@ portfolio-project/
 
 ### Installation
 ```bash
-git clone https://github.com/YOUR_USERNAME/system-health-log-monitor.git
+git clone https://github.com/riaaa2511system-health-log-monitor.git
 cd system-health-log-monitor
 pip install -r requirements.txt
 ```
@@ -103,4 +103,4 @@ See `.github/workflows/ci.yml` for the full pipeline definition.
 - Add code coverage reporting (`pytest-cov`) with a coverage badge
 
 ## Author
-Your Name — [LinkedIn](#) | [GitHub](#)
+Riya Gupta — [LinkedIn](https://www.linkedin.com/in/riya-gupta-02733924a/) | [GitHub](#)
